@@ -1,0 +1,55 @@
+body {background-color: #D6E8F5;
+      text-align: center;
+	  font-size: 15pt;
+	  font-family: "Architects Daughter", cursive;
+	  color: #E3F2FD;}
+	  
+h1, h2 {font-family: "PT Serif", serif;}
+
+p {font-size: 20pt;
+   color: #E3F2FD;}
+
+ul {list-style: none;
+	padding-left: 0;
+	margin: 0;}
+	
+.page-layout {display: grid;
+			  grid-template-columns: 380px 1fr;
+			  gap: 2em;
+			  width: min(1200px, 95%);
+			  margin: 50px auto;
+			  align-items: start;}
+			  
+.profile-sidebar {padding: 2em;
+				  border-radius: 0.5em;
+				  background: #15202B;
+				  border: 5px solid #5C768D;
+				  text-align: center;
+				  top: 2em;}
+				  
+.sidebar-photo {display: block;
+				width: 100%;
+				max-width: 150px;
+				height: 150px;
+				object-fit: cover;
+				border: 4px solid #38BDF8;
+				border-radius: 50%;
+				margin: 0 auto 1em;}
+
+.grid-boxes {width: 100%;
+			 display: grid;
+			 grid-template-columns: 1fr;}
+				 
+.grid-boxes .box {padding: 2em;
+				  border-radius: 0.5em;
+				  background: #15202B;
+				  border: 5px solid #5C768D;
+				  text-align: center;
+				  display: flex;
+				  flex-direction: column;}
+
+@media (max-width: 600px) {
+ .page-layout {grid-temple-columns: 1fr;}}
+
+
+	 
